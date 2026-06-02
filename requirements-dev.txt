@@ -1,0 +1,32 @@
+# Development and Optional Dependencies
+
+# For Phase 2: Azure Integration
+azure-ai-documentintelligence>=1.0.0
+azure-search-documents>=11.6.0
+azure-identity>=1.16.0
+
+# Testing & Validation
+pytest>=7.0.0
+pytest-asyncio>=0.20.0
+pytest-cov>=4.0.0
+coverage>=7.0.0
+
+# Code Quality
+black>=23.0.0
+flake8>=5.0.0
+isort>=5.10.0
+mypy>=0.990
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+
+# Performance Optimization
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Advanced PDF Processing (optional)
+pypdf>=3.0.0
+pdf2image>=1.16.0
+pytesseract>=0.3.10
+
